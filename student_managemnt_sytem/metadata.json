@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System",
+  "description": "College student performance tracking dashboard with course progress, interactive GPA metrics, What-If planners, and customized academic advice summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
